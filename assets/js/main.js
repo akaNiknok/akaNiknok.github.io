@@ -146,7 +146,7 @@
     { name: "Project E", role: "Lead PM", note: "cold start through closeout", s: "2026-02-22", e: "2026-05-05" },
     { name: "Project F", role: "Stand-in", note: "emergency weekend handover", s: "2026-03-07", e: "2026-03-08" },
     { name: "Project G", role: "Weekend PM", vip: true, note: "Pareto's VIP project at the time; also weekend technical lead support", s: "2026-04-24", e: "2026-08-17" },
-    { name: "Project H", role: "Weekend PM", note: "owns expert recruitment", s: "2026-09-01", e: null },
+    { name: "Project H", role: "Weekend PM", note: "owned expert recruitment", s: "2026-09-01", e: null },
     { name: "Project I", role: "Lead PM", note: "engineering CAD scoping", s: "2026-10-01", e: null }
   ];
   var ganttChart = doc.getElementById("gantt-chart");
@@ -156,7 +156,7 @@
   if (ganttChart && ganttScrub) {
     var DAY = 864e5;
     var g0 = Date.parse("2025-11-01");
-    var gNow = Date.now();
+    var gNow = Date.parse("2026-10-31"); // the job ended, so the chart stops here
     var gDays = Math.round((gNow - g0) / DAY);
     var pct = function (t) { return ((t - g0) / (gNow - g0)) * 100; };
     var monthFmt = function (t) { return new Date(t).toLocaleDateString("en-US", { month: "short" }); };
